@@ -1,0 +1,215 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    overflow-x: hidden;
+}
+
+#main{
+    width: 100%;
+    height: 100vh;
+    background-color: orangered;
+}
+
+nav{
+    position: fixed;
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0vw 10vw;
+    z-index: 99;
+
+}
+
+nav a{
+    text-decoration: none;
+    font-size: 1.2vw;
+    color: #fff;
+}
+
+nav i{
+    font-size: 1.5vw;
+     color: #fff;
+}
+
+.one{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(120deg,orange, rgba(255, 38, 0, 0.966));
+}
+
+#fanta{
+    position: absolute;
+   width: 35%;
+   z-index: 2;
+}
+
+.one h1{
+    color: #fff;
+    font-size: 20vw;
+    font-weight: 500;
+    z-index: 1;
+}
+
+#slice{
+    position: absolute;
+    width: 15%;
+    top: 25%;
+    left: 35%;
+    z-index: 1;
+}
+
+#orange{
+    position: absolute;
+    width: 20%;
+    z-index: 3;
+    top: 52%;
+    right: 30%;
+}
+
+#leaf{
+    position: absolute;
+    width: 20%;
+    top: 0%;
+    right: 0%;
+}
+
+#leaf2{
+    position: absolute;
+    top: 50%;
+    right: 10%;
+    width: 19%;
+    transform: rotate(210deg);
+}
+
+#leaf3{
+    position: absolute;
+    width: 15%;
+    top: 30%;
+    left: 15%;
+    z-index: 0;
+    transform: rotate(59deg);
+}
+
+.cntr-nav{
+    display: flex;
+    gap: 3vw;
+}
+
+.two{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+}
+
+.lft-two,.rght-two{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 2vw;
+    width: 50%;
+    height: 100%;
+    background-color: #233D4c;
+}
+
+.lft-two svg{
+    width: 30vw;
+    margin-top: 35vh;
+    margin-left: 2vw;
+    
+}
+
+.rght-two h1{
+    color: #fff;
+    font-size: 5vw;
+    font-weight: 500;
+    z-index: 2;
+}
+
+.rght-two p{
+    color: #fff;
+    width: 75%;
+    z-index: 2;
+}
+
+.three{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5vh;
+    position: relative;
+    width: 100%;
+    height: 100vh;
+   background-color: #233D4C;
+}
+
+.card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1vw;
+    width: 25%;
+    height: 55%;
+    border-radius: 20px;
+    background-color: #fff;
+}
+
+.card:nth-child(1){
+background: radial-gradient(circle at top, #ff4d4d, #b30000, #330000);
+}
+
+.card:nth-child(2){
+    background:linear-gradient(145deg,#ffb347,#ff7b00,#ff3d00);
+}
+
+.card:nth-child(3){
+   background: radial-gradient(circle at top, #4da6ff, #0047b3, #001a40);
+}
+
+.card h1{
+    margin-top: 35vh;
+    font-size: 3vw;
+    font-weight: 500;
+    color: #ffffff;
+}
+
+.card button{
+    padding: 1vw ;
+    border-radius: 50px;
+    border: none;
+    background-color: rgba(255, 170, 0, 0.938);
+    color: #ffffffe7;
+}
+
+#cocacola{
+    position: absolute;
+    width: 20%;
+    top: 15%;
+}
+
+.ice{
+    position: absolute;
+    top: 10%;
+    width: 18vw;
+}
+
+#pepsi{
+    position: absolute;
+    width: 22%;
+    top: 14%;
+}
