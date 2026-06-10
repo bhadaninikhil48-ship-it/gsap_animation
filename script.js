@@ -52,7 +52,7 @@ let tl=gsap.timeline({
         start:"0 50%",
         end:"50% 50%",
         scrub:2,
-        markers:true,
+        
     }
 })
 
@@ -109,7 +109,7 @@ let tl2=gsap.timeline({
         start:"0 50%",
         end:"40% 50%",
         scrub:2,
-        markers:true,
+       
     }
 })
 
